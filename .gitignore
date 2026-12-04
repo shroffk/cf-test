@@ -17,9 +17,20 @@
 /iocBoot/*ioc*/envPaths
 /iocBoot/perf_ioc_processes.json
 /iocBoot/*ioc*/relPaths.sh
+/iocBoot/ioccf-perf-*/
+/iocBoot/start_all_perf_iocs.*
+/iocBoot/stop_all_perf_iocs.*
+/iocBoot/verify_perf_pvs.*
+/README-perf-2m.md
 
 # Build directories
 O.*/
+*.d
+*_registerRecordDeviceDriver.cpp
+
+# Python cache files
+__pycache__/
+*.py[cod]
 
 # Common files created by other tools
 /QtC-*
