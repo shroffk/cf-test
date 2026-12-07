@@ -18,9 +18,10 @@
 /iocBoot/perf_ioc_processes.json
 /iocBoot/*ioc*/relPaths.sh
 /iocBoot/ioccf-perf-*/
-/iocBoot/start_all_perf_iocs.*
-/iocBoot/stop_all_perf_iocs.*
-/iocBoot/verify_perf_pvs.*
+/tools/perf/perf_ioc_processes.json
+/tools/perf/start_all_perf_iocs.*
+/tools/perf/stop_all_perf_iocs.*
+/tools/perf/verify_perf_pvs.*
 /README-perf-2m.md
 
 # Build directories
