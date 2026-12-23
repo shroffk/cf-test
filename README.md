@@ -64,6 +64,19 @@ The resulting status PVs include:
 - `TST{IOC:ioccf-perf-20}RecSyncState-Sts`
 - `TST{IOC:ioccf-perf-20}RecSyncMsg-I`
 
+## Build
+
+cf-test needs a built EPICS base and RecCaster. Override the default paths in
+`configure/RELEASE` by creating `configure/RELEASE.local`:
+
+```makefile
+RECCASTER=/path/to/reccaster
+EPICS_BASE=/path/to/epics-base
+```
+
+Then build with `make`. `make clean` and `make distclean` remove `db/`, so generate the
+test after building.
+
 ## Generate the test
 
 Generate the default 2 million PV test:
